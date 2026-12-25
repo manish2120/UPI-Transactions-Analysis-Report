@@ -13,7 +13,7 @@ The primary objectives of this project for me are:
 - Compare transaction performance across payment service providers.
 - Identify transaction trends and patterns.
 - Evaluate transaction amounts and volumes.
-- Check VBA for quick dashboard generation.
+- Automate report generation.
 - Generate meaningful business insights to support decision-making.
 
 ## 3. Preview
@@ -32,17 +32,19 @@ The primary objectives of this project for me are:
 - Total Amount
 
 ## 6. Business Insights
-- Success rate is 50.2% of all 1000 transactions which is slightly higher than failed transactions.
-- Busiest day in a week is Tuesday as compare to other days.
-- Failed payments are around 25 lakhs rupees.
-- The top UPI providers has been used is ICICI
-- Peak hours are usually around 11:00 am.
-- The most common transactions has been done between 5k to 10k INR.
+- Transaction success rate stands at 50.2% across 1,000 transactions.
+- Tuesday records the highest transaction volume.
+- The total value of failed transactions is approximately ₹25 lakh.
+- ICICI is the most frequently used UPI service provider.
+- Transaction activity peaks around 11:00 AM.
+- The most frequent transaction amount range is ₹5,000–₹10,000.
 
 ## 7. Tools & Technologies
 - Microsoft Excel
 - PivotTables
 - PivotCharts
 - Excel Formulas
+- Power Query
+- VBA
 - Data Validation
 - Claude AI - Experimented with Claude AI to explore faster dashboard generation and visualisation.
