@@ -17,7 +17,7 @@ The primary objectives of this project for me are:
 - Generate meaningful business insights to support decision-making.
 
 ## 3. Preview
-<a href="https://drive.google.com/drive/u/3/folders/1Y3Kqjg7pc558WN3eyClkA5NGwCtvgwUp">
+<a href="https://drive.google.com/file/d/16EegW9KN_BKtbv2NWIdyo7Rq1aMxup-V/view?usp=sharing">
   Click to Preview Project ↗
 </a>
 
